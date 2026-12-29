@@ -1,0 +1,786 @@
+/**
+ * @name Luma × JITW
+ * @description Clear Frost: neutral glossy glass, layered fog, physical lake ripples and 24 natural lightning patterns.
+ * @author Luma and JITW
+ * @version 4.8.3
+ * @mode dark
+ * @backdrop blur
+ * @image scene luma-still-scene-v46.png
+ * @image bolts luma-lightning-packed-v48.png
+ * @image foliage luma-foliage-crop-v48.png
+ * @resolution 60%
+ *
+ * Native Sunbird / Discord Phoenix theme. No remote imports, scripts, frame cache or additional plugins.
+ * Static clean scene plus isolated foliage, preserved lake matte, 24 baked lightning patterns. No duplicate tree.
+ */
+:root {
+  --bg-primary: #0e0e0e4d;
+  --bg-secondary: #0e0e0e6b;
+  --bg-tertiary: #09090900;
+  --bg-elevated: #1d1d1df5;
+  --accent-color: #a5acb6;
+  --ui-border-color: #00000000;
+  --text-normal: #f3f4f6;
+  --text-muted: #c3c6cb;
+  --background-base-lowest: #10101000;
+  --background-base-lower: #13131355;
+  --background-base-low: #11111139;
+  --app-frame-background: #1c1c1c20;
+  --app-frame-border: #00000000;
+  --chat-background-default: #10101012;
+  --home-background: #09090920;
+  --background-surface-high: #26282bec;
+  --background-surface-higher: #2d2f32f5;
+  --background-surface-highest: #323438fa;
+  --background-secondary-alt: #1b1b1b82;
+  --bg-surface-raised: #1d1d1de4;
+  --card-background-default: #26262674;
+  --card-secondary-bg: #34343456;
+  --background-accent: #3333334b;
+  --background-brand: #8c959f;
+  --background-mod-normal: #e2e2e221;
+  --background-mod-subtle: #ffffff10;
+  --background-mod-strong: #a2a2a228;
+  --background-mod-muted: #a2a2a214;
+  --background-scrim: #070707b8;
+  --background-scrim-lightbox: #070707e8;
+  --background-code: #0e0e0eee;
+  --channeltextarea-background: #bfc4cb22;
+  --input-background-default: #bfc4cb29;
+  --input-border-default: #d6d6d62b;
+  --input-border-hover: #d6d6d646;
+  --input-border-active: #909090;
+  --input-placeholder-text-default: #b1b1b1;
+  --channel-text-area-placeholder: #b1b1b1;
+  --input-text-default: #f2f2f2;
+  --modal-background: #141414f7;
+  --border-subtle: #00000000;
+  --border-normal: #00000000;
+  --border-muted: #00000000;
+  --border-strong: #00000000;
+  --border-focus: #d6dbe0;
+  --interactive-background-hover: #ffffff1c;
+  --interactive-background-active: #ffffff30;
+  --interactive-background-selected: #ffffff26;
+  --interactive-accent-background-selected: #797979;
+  --interactive-accent-background-hover: #909090;
+  --message-background-hover: #adadad10;
+  --message-highlight-background-default: #9595952a;
+  --message-highlight-background-hover: #95959532;
+  --mention-background: #ffffff1b;
+  --mention-foreground: #d9e3ed;
+  --message-mentioned-background-default: #ffffff17;
+  --message-mentioned-background-hover: #ffffff20;
+  --text-default: #f3f4f6;
+  --text-strong: #ffffff;
+  --text-subtle: #e0e2e5;
+  --text-brand: #c3cbd6;
+  --text-link: #c7d7e8;
+  --chat-text-muted: #bdbdbd;
+  --channels-default: #cbcbcb;
+  --channel-icon: #c0c0c0;
+  --icon-default: #d1d1d1;
+  --icon-strong: #f1f1f1;
+  --icon-subtle: #bdbdbd;
+  --icon-muted: #afafaf;
+  --interactive-text-default: #d1d1d1;
+  --interactive-text-hover: #fafafa;
+  --interactive-text-active: #f7f7f7;
+  --interactive-icon-default: #cdcdcd;
+  --interactive-icon-hover: #fafafa;
+  --interactive-icon-active: #f5f5f5;
+  --interactive-muted: #a2a2a2;
+  --control-primary-background-default: #c4c8ce;
+  --control-primary-background-hover: #dadee3;
+  --control-primary-background-active: #aab0b9;
+  --control-primary-text-default: #141619;
+  --control-primary-text-hover: #141619;
+  --control-primary-text-active: #141619;
+  --control-primary-icon-default: #141619;
+  --control-primary-icon-hover: #141619;
+  --control-primary-icon-active: #141619;
+  --control-primary-border-default: #ffffff34;
+  --control-secondary-background-default: #ffffff18;
+  --control-secondary-background-hover: #ffffff30;
+  --control-secondary-background-active: #ffffff40;
+  --control-secondary-border-default: #cccccc29;
+  --control-secondary-border-hover: #cccccc45;
+  --control-secondary-border-active: #cccccc52;
+  --control-secondary-text-default: #eaeaea;
+  --control-secondary-icon-default: #dddddd;
+  --control-icon-only-background-hover: #ababab1b;
+  --control-icon-only-background-active: #ababab2d;
+  --control-icon-only-border-hover: #cccccc24;
+  --control-icon-only-icon-default: #c9c9c9;
+  --reaction-background-default: #ababab16;
+  --reaction-background-hover: #ababab2b;
+  --reaction-background-reacted-default: #84848447;
+  --reaction-background-reacted-hover: #8484845d;
+  --reaction-border-default: #cccccc21;
+  --reaction-border-reacted-default: #9e9e9e70;
+  --reaction-text-default: #d5d5d5;
+  --reaction-text-reacted-default: #eeeeee;
+  --badge-notification-background: #a0a0a0;
+  --badge-primary-background: #939393;
+  --badge-primary-text: #1c1c1c;
+  --scrollbar-auto-thumb: #c4c4c435;
+  --scrollbar-thin-thumb: #c4c4c435;
+  --scrollbar-auto-track: #00000000;
+  --scrollbar-thin-track: #00000000;
+}
+
+
+/* Borderless glass panels, matching the release concept. No changes to native controls. */
+#workspace { background: #09090900; border: 0px solid #00000000; border-radius: 14px; }
+#title-bar { background: #0e0e0e14; border: 0px solid #00000000; border-top-left-radius: 14px; border-top-right-radius: 14px; }
+#sunbird-server-row { background: #0e0e0e3a; border: 0px solid #00000000; border-radius: 0px; }
+#rail-nav > #rail { background: #09090d8e; border: 0px solid #00000000; border-radius: 0px; }
+#sidebar-nav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: auto;
+  top: 0;
+  bottom: 0;
+  height: auto;
+  background: #0c0c0f91;
+  border: 0px solid #00000000;
+  border-radius: 0px;
+}
+#chat-pane,
+#forum-page,
+#friends-tab-panel { background: #0c0d101e; border: 0px solid #00000000; border-radius: 0px; }
+#channel-header,
+#thread-header { background: #0d0d106e; border: 0px solid #00000000; border-radius: 0px; }
+#member-list-aside,
+#friends-active-now,
+#dm-profile-aside { background: #0e0e127e; border: 0px solid #00000000; border-radius: 0px; }
+#user-panels { background: #0c0c0f70; border: 0px solid #00000000; border-radius: 0px; }
+
+
+/* One clean preblurred scene; no RGB blending with an unwarped duplicate.
+   The packed alpha holds the foreground matte above and lake mask below. */
+@shader background {
+  fn hash1(v: f32) -> f32 {
+    let a=fract(v*0.1031);
+    return fract(a*(a+19.19)*(a+3.17));
+  }
+  fn hash2(p: vec2f) -> f32 {
+    let h=fract(vec3f(p.x,p.y,p.x)*0.1031);
+    let q=h+vec3f(dot(h,h.yzx+vec3f(33.33)));
+    return fract((q.x+q.y)*q.z);
+  }
+
+  /* Falling droplets: distinct elliptical head plus a tapering motion-blur tail.
+     Independent sparse near and far layers, faster/bigger in the foreground. */
+  fn rainLayer(uv:vec2f,t:f32,cols:f32,rows:f32,speed:f32,wind:f32,threshold:f32,size:f32) -> vec3f {
+    let g=vec2f((uv.x-wind*uv.y)*(1672.0/941.0)*cols,(uv.y-t*speed)*rows);
+    let id=floor(g); let f=fract(g);
+    let n=hash2(id);
+    if(n<threshold){return vec3f(0.0);}
+    let centerX=0.22+0.56*hash2(id+vec2f(11.0,23.0));
+    let headY=0.58+0.20*hash2(id+vec2f(19.0,47.0));
+    let dy=f.y-headY;
+    let dx=f.x-centerX;
+    let halfW=(0.055+0.013*n)*size;
+    let radY=halfW*rows/cols*(0.78+0.28*n);
+    let e=vec2f(dx/halfW,dy/radY);
+    let d2=dot(e,e);
+    let body=1.0-smoothstep(0.65,1.35,d2);
+    let rim=body*smoothstep(0.35,0.91,d2)*smoothstep(-0.25,0.78,-e.x-0.50*e.y);
+    let h=e+vec2f(0.28,0.29);
+    let glint=body*(1.0-smoothstep(0.04,0.19,dot(h,h)));
+    let tailLen=(0.14+0.11*n)*size;
+    let along=max(-dy,0.0);
+    let taper=1.0-clamp(along/max(tailLen,0.001),0.0,1.0);
+    let tailW=halfW*(0.26+0.54*taper);
+    let tail=(1.0-smoothstep(tailW,tailW+0.036,abs(dx)))*taper*step(dy,0.0)*step(-tailLen,dy);
+    return vec3f(body,rim+0.4*glint,0.48*tail*mix(0.60,1.0,n));
+  }
+
+  /* Water adhering to glass: stationary beads plus independent slow rivulets.
+     All normals share the EXISTING single refracted scene sample. */
+  // Wet window optics: many differently shaped pinned droplets, asymmetric impact splats,
+  // fast gravity drainage and optically translucent condensate. All use the shared scene lookup.
+  struct WetPane {
+    lens:vec4f,
+    condensation:f32,
+  }
+  fn wetUnion(a:vec4f,b:vec4f)->vec4f {
+    return vec4f(select(a.xy,b.xy,dot(b.xy,b.xy)>dot(a.xy,a.xy)),max(a.z,b.z),min(a.w,b.w));
+  }
+  fn dropletShade(e:vec2f,enabled:f32,strength:f32)->vec4f {
+    let d2=dot(e,e);
+    if(d2>=1.18 || enabled<=0.0){return vec4f(0.0);}
+    let body=(1.0-smoothstep(0.73,1.18,d2))*enabled;
+    let dome=sqrt(max(0.0,1.0-d2));
+    let rim=body*smoothstep(0.30,0.83,d2);
+    let hp=e+vec2f(0.29,0.39);
+    let glint=body*(1.0-smoothstep(0.025,0.15,dot(hp,hp)));
+    let lightEdge=rim*smoothstep(-0.15,0.82,e.y-0.42*e.x);
+    let darkEdge=rim*smoothstep(-0.18,0.83,-e.y+0.38*e.x);
+    return vec4f(-e*body*dome*vec2f(0.0086,0.0052)*strength,
+                 (0.055*glint+0.178*lightEdge)*strength,
+                 (-0.048*body-0.168*darkEdge)*strength);
+  }
+  fn organicLens(e:vec2f,seed:f32,enabled:f32,strength:f32)->vec4f {
+    let d2=dot(e,e);
+    if(d2>=2.05 || enabled<=0.0){return vec4f(0.0);}
+    let d=e*inverseSqrt(max(d2,0.00001));
+    let tri=d.x*(d.x*d.x-3.0*d.y*d.y);
+    let tri2=d.y*(3.0*d.x*d.x-d.y*d.y);
+    let skew=2.0*hash1(seed*73.1+3.1)-1.0;
+    let contour=clamp(1.0+0.19*(2.0*seed-1.0)*tri+0.125*skew*tri2+0.065*(d.y*d.y-d.x*d.x)+0.06*d.x*skew,0.76,1.29);
+    return dropletShade(e/contour,enabled,strength);
+  }
+  fn filmLobe(p:vec2f,c:vec2f,s:vec2f)->vec3f {
+    let q=(p-c)/s;
+    return vec3f(dot(q,q),q/s);
+  }
+  fn mergeField(a:vec3f,b:vec3f,k:f32)->vec3f {
+    let h=clamp(0.5+0.5*(b.x-a.x)/k,0.0,1.0);
+    return vec3f(mix(b.x,a.x,h)-k*h*(1.0-h),mix(b.yz,a.yz,h));
+  }
+  fn irregularFilm(p:vec2f,seed:f32,strength:f32)->vec4f {
+    if(any(abs(p)>vec2f(1.48))||strength<=0.0){return vec4f(0.0);}
+    let side=select(-1.0,1.0,seed>0.5);
+    let a=filmLobe(p,vec2f(-0.08*side,0.0),vec2f(0.77,0.68+0.12*seed));
+    let b=filmLobe(p,vec2f((0.27+0.16*seed)*side,-0.18),vec2f(0.43+0.16*seed,0.41));
+    let c=filmLobe(p,vec2f(-0.26*side,0.29+0.09*seed),vec2f(0.36,0.49));
+    let field=mergeField(mergeField(a,b,0.30),c,0.27);
+    if(field.x>=1.15){return vec4f(0.0);}
+    let body=1.0-smoothstep(0.70,1.15,field.x);
+    let rim=body*smoothstep(0.44,0.89,field.x);
+    let normal=field.yz/max(length(field.yz),0.001);
+    let lightAngle=dot(normal,vec2f(-0.36,0.93));
+    let dome=sqrt(clamp(1.0-field.x,0.0,1.0));
+    let refr=-clamp(field.yz,vec2f(-1.55),vec2f(1.55))*body*dome*vec2f(0.0110,0.0065);
+    return vec4f(refr*strength,0.185*rim*smoothstep(-0.15,0.82,lightAngle)*strength,(-0.036*body-0.205*rim*smoothstep(-0.12,0.85,-lightAngle))*strength);
+  }
+  fn paneStream(dx:f32,width:f32,amount:f32)->vec4f {
+    let tx=dx/max(width,0.003);
+    let shape=(1.0-smoothstep(0.67,1.24,abs(tx)))*amount;
+    let rim=smoothstep(0.40,0.78,abs(tx))*(1.0-smoothstep(0.97,1.65,abs(tx)))*amount;
+    let bright=rim*smoothstep(-1.0,1.0,-tx);
+    let dark=rim*smoothstep(-1.0,1.0,tx);
+    return vec4f(vec2f(-clamp(tx,-1.0,1.0)*shape*0.0040,0.00015*shape),0.103*bright,-0.078*shape-0.039*dark);
+  }
+  // Larger occasional splats use a separate wide lane, independent from narrow rivulets.
+  // A real impact is briefly a broad flattened, irregularly lobed lens, then falls and leaves a wet trace.
+  fn broadImpactPath(y:f32,y0:f32,x0:f32,ph:f32)->f32 {
+    let d=y-y0;
+    return x0+0.008*(sin(d*19.0+ph)-sin(ph))+0.0032*(sin(d*47.0+ph*1.7)-sin(ph*1.7));
+  }
+  fn broadImpact(uv:vec2f,t:f32)->vec4f {
+    let cols=10.0;
+    let col=floor(uv.x*cols);
+    let h=hash1(col+19.2);
+    let period=5.1+3.1*h;
+    let tick=t/period+h;
+    let event=floor(tick);
+    let n=hash2(vec2f(col,event+44.7));
+    if(n<0.24){return vec4f(0.0);}
+    let k=hash2(vec2f(col,event+8.3));
+    let age=fract(tick)*period-(0.22+0.55*k);
+    if(age<0.0 || age>1.82){return vec4f(0.0);}
+    let x0=(col+0.36+0.28*k)/cols;
+    let y0=0.10+0.65*hash2(vec2f(col,event+71.2));
+    let ph=6.283*n;
+    let release=0.13+0.13*k;
+    let tau=max(age-release,0.0);
+    let hy=y0+0.09*tau+0.42*tau*tau;
+    if(abs(uv.x-x0)>0.045 || uv.y<y0-0.034 || uv.y>hy+0.045){return vec4f(0.0);}
+    let growth=smoothstep(0.0,0.082,age);
+    let recoil=smoothstep(0.09,release+0.16,age);
+    let rx=mix(mix(0.004,0.019+0.010*n,growth),0.008+0.006*n,recoil);
+    let ry=mix(mix(0.004,0.012+0.009*k,growth),0.020+0.010*k,recoil);
+    let hx=broadImpactPath(hy,y0,x0,ph);
+    let e=(uv-vec2f(hx,hy))/vec2f(rx,ry);
+    let alive=smoothstep(0.0,0.022,age)*(1.0-smoothstep(1.34,1.82,age));
+    var result=vec4f(0.0);
+    if(dot(e,e)<2.05){
+      let transition=smoothstep(release+0.06,release+0.24,age);
+      if(transition<0.999){
+        result=irregularFilm(e,n,alive*(1.15+0.26*(1.0-recoil)));
+      }
+      if(transition>0.001){
+        let rolling=organicLens(e,k,alive,1.22);
+        result=mix(result,rolling,transition);
+      }
+    }
+    let xp=broadImpactPath(uv.y,y0,x0,ph);
+    let back=hy-uv.y;
+    if(back>0.0 && uv.y>y0){
+      let width=(0.0025+0.0022*k)*(0.55+0.45*sin((uv.y-y0)*86.0+ph)*0.45+0.25);
+      let life=smoothstep(0.006,0.020,back)*smoothstep(0.0,0.016,uv.y-y0)*(1.0-smoothstep(1.33,1.82,age));
+      result=wetUnion(result,paneStream((uv.x-xp)*10.0,width*10.0,life));
+      let span=uv.y-y0;
+      let fork=smoothstep(0.045,0.16,span)*(1.0-smoothstep(0.31,0.53,span))*step(0.5,n);
+      if(fork>0.01){
+        let side=select(-1.0,1.0,k>0.5);
+        result=wetUnion(result,paneStream((uv.x-xp-side*0.006*fork)*10.0,width*6.4,life*fork*0.65));
+      }
+    }
+    return result;
+  }
+
+  fn glassBeads(uv:vec2f,t:f32)->WetPane {
+    var bead=vec4f(0.0);
+    var wetTrace=0.0;
+    // Dense stable micro/medium beads; different aspect ratios, skew, asymmetric outlines and merged shapes.
+    let grid=vec2f(96.0,54.0);
+    let g=uv*grid;
+    let id=floor(g);
+    let j=hash2(id+vec2f(41.7,66.1));
+    let cellUV=(id+vec2f(0.5))/grid;
+    let m=vec2f(6.6*cellUV.x+1.15*cellUV.y,3.9*cellUV.y-0.72*cellUV.x);
+    let mi=floor(m);
+    let h=hash2(mi+vec2f(53.3,18.1));
+    let mc=vec2f(0.39+0.22*h,0.39+0.22*hash2(mi+vec2f(71.1,13.2)));
+    let md=(fract(m)-mc)*vec2f(1.0,1.12);
+    let wetPatch=(1.0-smoothstep(0.025,0.17,dot(md,md)))*step(0.10,h);
+    if(j>0.77-0.50*wetPatch){
+      let sizeH=hash2(id+vec2f(61.2,12.7));
+      let shapeH=hash2(id+vec2f(91.4,42.7));
+      let r=0.095+(0.196+0.020*wetPatch)*sizeH*sqrt(sizeH);
+      let ry=min(0.315,r*(0.62+0.74*hash2(id+vec2f(27.1,8.0))));
+      let margin=vec2f(r,ry)*1.31+vec2f(0.010);
+      let center=vec2f(0.15+0.70*hash2(id+vec2f(33.1,7.2)),0.15+0.70*hash2(id+vec2f(3.2,91.0)));
+      let safeCenter=clamp(center,margin,vec2f(1.0)-margin);
+      let e=(fract(g)-safeCenter)/vec2f(r,ry);
+      if(dot(e,e)<2.05){
+        let sx=0.12*(shapeH-0.5);
+        let q=e+vec2f(sx*(e.y*e.y-0.3)+0.08*e.x*e.y,0.11*(sizeH-0.5)*(e.x*e.x-0.3));
+        if(sizeH>0.67 && shapeH>0.55){
+          bead=irregularFilm(q*1.03,shapeH,0.62+0.32*sizeH);
+        }else{
+          bead=organicLens(q,shapeH,1.0,0.65+0.37*sizeH);
+        }
+      }
+    }
+
+    bead=wetUnion(bead,broadImpact(uv,t));
+    // Condensation is a translucent, slightly uneven film ON the glass, not a second cloud layer.
+    let cloudy=0.52+0.26*sin(uv.x*13.0+uv.y*8.0)+0.22*sin(uv.x*29.0-uv.y*19.0+0.35*sin(t*0.06));
+    let edgeMist=0.28+0.72*smoothstep(0.10,0.68,length((uv-vec2f(0.50,0.48))*vec2f(1.0,0.90)));
+    let condensation=(0.065+0.20*smoothstep(0.15,0.86,cloudy)+0.052*wetPatch)*edgeMist+0.038;
+
+    // Persistent winding streams: some run straight, some broaden or split into adjacent paths.
+    let gx=uv.x*24.0;
+    let col=floor(gx);
+    let localX=fract(gx);
+    let n=hash2(vec2f(col,83.17));
+    let k=hash2(vec2f(col,17.63));
+    let cluster=hash2(vec2f(floor(col/3.0),92.4));
+    let pathSeed=hash2(vec2f(col,63.2));
+    let lane=0.35+0.30*pathSeed;
+    if(n>mix(0.48,0.08,smoothstep(0.28,0.74,cluster)) && abs(localX-lane)<0.43){
+      let wav=0.060*sin(uv.y*13.0+pathSeed*6.28)+0.035*sin(uv.y*40.0+k*8.0)+0.013*sin(uv.y*91.0+pathSeed*7.0);
+      let path=clamp(lane+wav,0.33,0.67);
+      let dx=localX-path;
+      let channelWidth=(0.029+0.054*k)*(0.52+0.48*smoothstep(0.12,0.88,0.5+0.5*sin(uv.y*34.0+pathSeed*6.28)));
+      let runStart=select(0.0,0.05+0.36*hash1(col*7.31),k<0.73);
+      let runEnd=select(1.0,0.61+0.39*hash1(col*3.93+12.0),k<0.69);
+      let runEnvelope=smoothstep(runStart-0.045,runStart+0.035,uv.y)*(1.0-smoothstep(runEnd-0.03,runEnd+0.055,uv.y));
+      let channelLife=(0.12+0.76*smoothstep(0.15,0.83,0.5+0.5*sin(uv.y*8.0+pathSeed*4.0)))*runEnvelope;
+      if(abs(dx)<1.80*channelWidth){
+        let channel=(1.0-smoothstep(channelWidth*0.60,channelWidth*1.80,abs(dx)))*channelLife;
+        let film=paneStream(dx,channelWidth,channelLife*0.57);
+        bead=wetUnion(bead,film);
+        wetTrace=max(wetTrace,channel*0.65);
+      }
+      // Each lane gets independently timed droplets that strike at different heights and drain rapidly.
+      // They briefly spread into asymmetrical water blobs, then collapse into irregular faster runnels.
+      let period=3.0+3.0*k;
+      var stream=vec4f(0.0);
+      for(var head=0u;head<2u;head++){
+        let cycle=t/period+n*7.0+f32(head)*(0.43+0.10*k);
+        let tick=floor(cycle);
+        let event=hash2(vec2f(col,tick+f32(head)*103.3));
+        let style=hash2(vec2f(col+19.2,tick+f32(head)*57.6));
+        let age=fract(cycle)*period-0.17*style;
+        if(age<0.0 || event<0.12){continue;}
+        let startY=0.055+0.70*hash2(vec2f(col+7.13,tick+f32(head)*61.7));
+        let release=0.12+0.15*style;
+        let tau=max(age-release,0.0);
+        let p=tau*3.0;
+        let slip=(floor(p)+smoothstep(0.14,0.80,fract(p)))/3.0;
+        let travel=(0.22+0.33*event)*(0.78*tau+0.22*slip)+0.17*tau*tau;
+        let headY=startY+travel;
+        let dy=uv.y-headY;
+        let back=-dy;
+        let trailLen=min(0.30+0.31*style,travel);
+        if(dy>0.064 || dy<(-max(0.064,trailLen)) || uv.y<startY-0.064){continue;}
+        let eventPath=clamp(path+0.027*sin(uv.y*76.0+style*7.0),0.33,0.67);
+        let ex=localX-eventPath;
+        let spread=smoothstep(0.0,0.070,age);
+        let collapse=smoothstep(0.075,0.24+0.12*style,age);
+        let alive=smoothstep(0.0,0.030,age);
+        let bloom=spread*(1.0-collapse);
+        let rx=mix(0.050+0.21*spread,0.093+0.091*event,collapse);
+        let ry=mix(0.007+0.017*spread,0.012+0.018*style,collapse);
+        let taper=mix(1.0,0.70+0.30*smoothstep(-0.018,0.007,dy),collapse);
+        let e=vec2f(ex/(rx*taper),dy/ry);
+        var roll=vec4f(0.0);
+        let shapeTransition=select(smoothstep(0.24,0.40,age),0.0,event>0.71);
+        if(shapeTransition<0.999){roll=irregularFilm(e,style,alive*(1.10+0.35*bloom));}
+        if(shapeTransition>0.001){
+          let flowing=organicLens(e,style,alive,1.22+0.12*event);
+          roll=mix(roll,flowing,shapeTransition);
+        }
+        // Some splats split into a neighboring small bead, then join as gravity takes over.
+        if(event>0.59 && age<0.36){
+          let side=select(-1.0,1.0,style>0.5);
+          let lobe=vec2f((ex-side*0.071*(1.0-collapse))/(rx*0.52),(dy+0.014*(1.0-collapse))/(ry*0.58));
+          let joined=organicLens(lobe,event,alive*(1.0-smoothstep(0.16,0.36,age)),0.98);
+          roll=wetUnion(roll,joined);
+        }
+        if(tau>0.010 && back>0.0 && uv.y>=startY-0.003 && back<trailLen){
+          let life=smoothstep(0.002,0.012,back)*(1.0-smoothstep(trailLen*0.55,trailLen,back));
+          let v=back/max(trailLen,0.001);
+          let rough=0.74+0.26*sin(uv.y*104.0+style*7.0);
+          let width=(0.035+0.039*event)*rough*(0.55+0.45*(1.0-v));
+          let mainTrace=paneStream(ex,width,life);
+          roll=wetUnion(roll,mainTrace);
+          let along=uv.y-startY;
+          let fork=smoothstep(0.045,0.13,along)*(1.0-smoothstep(0.30+0.08*style,0.45+0.08*style,along))*step(0.38,event);
+          let side=select(-1.0,1.0,style>0.5);
+          let splitX=ex-side*(0.072+0.061*style)*fork;
+          if(fork>0.01){
+            let forkTrace=paneStream(splitX,width*0.57,life*fork*0.75);
+            roll=wetUnion(roll,forkTrace);
+          }
+          wetTrace=max(wetTrace,(1.0-smoothstep(width*0.4,width*1.65,abs(ex)))*life);
+        }
+        stream=wetUnion(stream,roll);
+      }
+      bead=wetUnion(bead,stream);
+    }
+    // Wet channels locally clear the surface haze, while the little beads stay pinned for a long time.
+    let cleared=clamp(wetTrace*0.70+max(0.0,-bead.w)*0.45,0.0,0.90);
+    return WetPane(bead,condensation*(1.0-cleared));
+  }
+
+  /* Shallow surface height gradient in perspective world-plane space.
+     Local normals refract reflected details; the underlying lake does not scroll. */
+  fn swellGradient(p:vec2f,t:f32) -> vec2f {
+    let k1=vec2f(2.9,8.0); let k2=vec2f(-4.3,14.4);
+    return 0.0085*k1*cos(dot(p,k1)-t*1.65)+0.0030*k2*cos(dot(p,k2)-t*2.35);
+  }
+
+  /* Lake impacts: concentric surface waves and projected ballistic droplets.
+     World-plane rings are anchored to their contact point, never a scrolling photo. */
+  fn impactCenter(id:vec2f,event:f32)->vec2f {
+    let j=vec2f(event*3.71,event*7.13);
+    return vec2f(0.5)+vec2f(hash2(id+j+vec2f(17.0,91.0))-0.5,hash2(id+j+vec2f(71.0,29.0))-0.5)*0.40;
+  }
+  // Each impact chooses a distinct timing, amplitude and shape per event.
+  fn impactClock(id:vec2f,offset:vec2f,t:f32)->vec4f {
+    let h=hash2(id+offset);
+    let period=1.55+1.20*h;
+    let tick=t/period+h;
+    let cycle=floor(tick);
+    let event=hash2(id+offset+vec2f(cycle*17.17,cycle*29.31));
+    let shape=hash2(id+offset+vec2f(cycle*31.7+17.1,cycle*11.3+6.2));
+    let age=fract(tick)*period-(0.14+0.38*shape);
+    return vec4f(cycle,age,event,shape);
+  }
+  fn ringGrid(p:vec2f,t:f32,freq:f32,offset:vec2f,threshold:f32,weight:f32) -> vec3f {
+    let u=p*freq+offset;
+    let id=floor(u);
+    let clock=impactClock(id,offset,t);
+    let age=clock.y;
+    let event=clock.z;
+    let shape=clock.w;
+    let duration=0.66+0.60*shape;
+    if(event<threshold || age<0.0 || age>duration){return vec3f(0.0);}
+    let f=fract(u);
+    let delta=f-impactCenter(id,clock.x)-age*vec2f(0.010,-0.005);
+    let stretch=vec2f(0.96+0.10*shape,1.04-0.09*shape);
+    let r=length(delta*stretch);
+    let front=0.014+(0.17+0.15*event)*age;
+    let z=r-front;
+    let life=smoothstep(0.0,0.07,age)*(1.0-smoothstep(duration*0.45,duration,age));
+    let spread=0.070+0.055*shape;
+    let envelope=(1.0-smoothstep(0.008,spread,abs(z+0.024)))*life;
+    let edge=smoothstep(0.0,0.035,min(min(f.x,1.0-f.x),min(f.y,1.0-f.y)));
+    let dir=delta/max(r,0.001);
+    let dx=dir.x*freq*p.y*(1672.0/941.0)/sunbird.resolution.x;
+    let dy=freq*(dir.x*p.x+dir.y*p.y)*p.y/sunbird.resolution.y;
+    let omega=43.0+25.0*shape;
+    let aa=1.0-smoothstep(1.5,4.0,omega*length(vec2f(dx,dy)));
+    let amplitude=0.36+0.62*event*event;
+    let packet=envelope*edge*weight*aa*amplitude;
+    let angle=z*omega;
+    let slope=0.076*sin(angle)*packet;
+    let side=dot(dir,vec2f(-0.43+0.40*shape,0.90));
+    let crescent=0.22+0.78*abs(side);
+    let dimple=(1.0-smoothstep(0.014,0.047,r))*(1.0-smoothstep(0.015,0.15,age))*0.24*weight;
+    let highlight=(0.32*cos(angle)+0.68*sin(angle)*side)*packet*crescent-dimple;
+    return vec3f(dir*slope,highlight);
+  }
+  fn impactRing(p:vec2f,t:f32) -> vec4f {
+    let broad=ringGrid(p,t,2.9,vec2f(0.0),0.50,1.0);
+    let fine=ringGrid(p,t,5.3,vec2f(0.43,0.61),0.60,0.43);
+    let rings=broad+fine;
+    return vec4f(rings.xy,rings.z,0.0);
+  }
+  fn surfaceProject(q:vec2f,h:f32)->vec2f {
+    let z=max(q.y,0.1);
+    return vec2f(0.5+q.x/(z*(1672.0/941.0)),0.60+(1.0-h)/z);
+  }
+  fn dropDot(uv:vec2f,q:vec2f,h:f32,radius:f32)->f32 {
+    let c=surfaceProject(q,h);
+    let r=max(radius/max(q.y,0.1),0.00055);
+    let d=(uv-c)*vec2f(1672.0/941.0,0.86)/r;
+    return 1.0-smoothstep(0.55,1.30,length(d));
+  }
+  fn splashCell(uv:vec2f,id:vec2f,t:f32)->f32 {
+    let clock=impactClock(id,vec2f(0.0),t);
+    let h=clock.z;
+    let shape=clock.w;
+    if(h<0.66){return 0.0;}
+    let age=clock.y;
+    let duration=0.14+0.13*shape;
+    if(age>=duration || age<(-0.10)){return 0.0;}
+    let origin=(id+impactCenter(id,clock.x))/2.9;
+    if(origin.y<2.44 || origin.y>5.0){return 0.0;}
+    let base=surfaceProject(origin,0.0);
+    let localPos=(uv-base)*vec2f(1672.0/941.0,1.0)*origin.y;
+    if(abs(localPos.x)>0.085 || localPos.y<(-0.080) || localPos.y>0.065){return 0.0;}
+    if(age<0.0){
+      // A tiny final falling streak meets the exact center of the next impact.
+      let hgt=0.045*(-age)/0.10;
+      let c=surfaceProject(origin,hgt);
+      let tail=surfaceProject(origin-vec2f(0.010,0.0),hgt+0.015);
+      let p=(uv-c)*vec2f(1672.0/941.0,1.0);
+      let seg=(tail-c)*vec2f(1672.0/941.0,1.0);
+      let u=clamp(dot(p,seg)/max(dot(seg,seg),0.000001),0.0,1.0);
+      let radius=max(0.0039/origin.y,0.0004);
+      return 0.50*(1.0-smoothstep(radius*0.5,radius*1.6,length(p-u*seg)))*(1.0-0.7*u);
+    }
+    let u=age/duration; let arc=4.0*u*(1.0-u); let k=0.47+0.45*h+0.24*shape;
+    let d1=dropDot(uv,origin+vec2f(-0.027,0.013)*u,0.037*arc*k,0.0058);
+    let d2=dropDot(uv,origin+vec2f(0.012+0.022*shape,-0.010)*u,0.027*arc*k,0.0045);
+    let fade=smoothstep(0.0,0.08,u)*(1.0-smoothstep(0.70,1.0,u));
+    // Brief flared liquid crown (an upward lip and elliptical opening at the point of contact).
+    let px=(uv-base)*vec2f(1672.0/941.0,1.0)*origin.y;
+    let life=1.0-smoothstep(0.03,0.43,u);
+    let crownWidth=0.010+0.020*smoothstep(0.0,0.40,u);
+    let crownHeight=0.006+0.018*sin(clamp(u/0.48,0.0,1.0)*3.14159);
+    let normalizedX=clamp(abs(px.x)/crownWidth,0.0,1.2);
+    let wallY=-crownHeight*pow(normalizedX,1.65);
+    let wall=(1.0-smoothstep(0.001,0.004,abs(px.y-wallY)))*(1.0-smoothstep(crownWidth*0.80,crownWidth*1.14,abs(px.x)))*life;
+    let oval=length(px/vec2f(crownWidth,0.0038+0.004*u));
+    let mouth=(1.0-smoothstep(0.13,0.30,abs(oval-1.0)))*life;
+    let small=fade*max(d1,0.65*d2);
+    let crown=max(0.44*wall,0.13*mouth);
+    var result=max(small,0.44*crown);
+    if(h>0.85){
+      let d3=dropDot(uv,origin+vec2f(0.005,0.022)*u,0.048*arc*k,0.0045);
+      let d4=dropDot(uv,origin+vec2f(0.016,-0.028)*u,0.020*arc*k,0.0042);
+      result=max(crown,fade*max(max(d1,d2),max(d3,0.72*d4)));
+    }
+    return result*(0.62+0.35*shape);
+  }
+  fn impactSplash(uv:vec2f,p:vec2f,t:f32)->f32 {
+    let cell=p*2.9;
+    let id=floor(cell);
+    let mid=floor(cell*0.971);
+    let high=floor(cell*0.940);
+    var amount=splashCell(uv,id,t);
+    if(any(mid!=id)){amount=max(amount,splashCell(uv,mid,t));}
+    if(any(high!=mid)&&any(high!=id)){amount=max(amount,splashCell(uv,high,t));}
+    return amount;
+  }
+
+  fn schlick(x:f32)->f32{
+    let y=1.0-clamp(x,0.0,1.0); let y2=y*y;
+    return 0.02+0.98*y2*y2*y;
+  }
+
+  /* 24 baked white-blue-violet branching leaders; 4 contain a second simultaneous strike.
+     Coprime step cycles all patterns without repeats; variable phase avoids a metronome. */
+  // Exact original lightning texels, with unused black portions removed losslessly.
+  struct BoltCrop {
+    original:vec4f,
+    packed:vec2f,
+  }
+  fn boltCrop(index:u32)->BoltCrop {
+    switch index {
+      case 0u: { return BoltCrop(vec4f(0.0,0.0,232.0,251.0),vec2f(1.0,805.0)); }
+      case 1u: { return BoltCrop(vec4f(286.0,0.0,235.0,268.0),vec2f(265.0,271.0)); }
+      case 2u: { return BoltCrop(vec4f(416.0,0.0,224.0,268.0),vec2f(738.0,271.0)); }
+      case 3u: { return BoltCrop(vec4f(70.0,0.0,229.0,243.0),vec2f(1389.0,805.0)); }
+      case 4u: { return BoltCrop(vec4f(21.0,0.0,552.0,254.0),vec2f(1253.0,541.0)); }
+      case 5u: { return BoltCrop(vec4f(0.0,0.0,221.0,268.0),vec2f(964.0,271.0)); }
+      case 6u: { return BoltCrop(vec4f(118.0,0.0,279.0,268.0),vec2f(786.0,1.0)); }
+      case 7u: { return BoltCrop(vec4f(538.0,0.0,102.0,268.0),vec2f(1187.0,271.0)); }
+      case 8u: { return BoltCrop(vec4f(69.0,0.0,275.0,247.0),vec2f(1112.0,805.0)); }
+      case 9u: { return BoltCrop(vec4f(83.0,0.0,548.0,262.0),vec2f(1.0,541.0)); }
+      case 10u: { return BoltCrop(vec4f(176.0,0.0,308.0,258.0),vec2f(741.0,541.0)); }
+      case 11u: { return BoltCrop(vec4f(58.0,0.0,278.0,268.0),vec2f(1067.0,1.0)); }
+      case 12u: { return BoltCrop(vec4f(51.0,0.0,234.0,268.0),vec2f(502.0,271.0)); }
+      case 13u: { return BoltCrop(vec4f(150.0,0.0,271.0,268.0),vec2f(1347.0,1.0)); }
+      case 14u: { return BoltCrop(vec4f(375.0,0.0,247.0,249.0),vec2f(863.0,805.0)); }
+      case 15u: { return BoltCrop(vec4f(0.0,0.0,486.0,268.0),vec2f(1.0,1.0)); }
+      case 16u: { return BoltCrop(vec4f(56.0,0.0,254.0,267.0),vec2f(1291.0,271.0)); }
+      case 17u: { return BoltCrop(vec4f(440.0,0.0,200.0,256.0),vec2f(1051.0,541.0)); }
+      case 18u: { return BoltCrop(vec4f(194.0,0.0,262.0,268.0),vec2f(1.0,271.0)); }
+      case 19u: { return BoltCrop(vec4f(53.0,0.0,295.0,268.0),vec2f(489.0,1.0)); }
+      case 20u: { return BoltCrop(vec4f(0.0,0.0,626.0,250.0),vec2f(235.0,805.0)); }
+      case 21u: { return BoltCrop(vec4f(0.0,0.0,188.0,259.0),vec2f(551.0,541.0)); }
+      case 22u: { return BoltCrop(vec4f(244.0,0.0,193.0,268.0),vec2f(1620.0,1.0)); }
+      case 23u: { return BoltCrop(vec4f(467.0,0.0,173.0,266.0),vec2f(1547.0,271.0)); }
+      default: {return BoltCrop(vec4f(0.0),vec2f(0.0));}
+    }
+  }
+
+  fn stormLight(uv:vec2f,t:f32,skyMask:f32,waterMask:f32,grad:vec2f) -> vec3f {
+    let cycle=floor(t/4.0); let seed=cycle+19.7;
+    let phase=t-cycle*4.0-0.90*hash1(seed*7.31);
+    if(phase<0.0 || phase>=1.08){return vec3f(0.0);}
+    let water=waterMask>0.015;
+    if(!water && (skyMask<=0.004 || uv.y>0.74)){return vec3f(0.0);}
+    let offset=floor(hash1(floor(cycle/24.0)+2.7)*24.0);
+    let raw=cycle*7.0+offset; let index=raw-24.0*floor(raw/24.0);
+    var p=uv;
+    if(water){
+      p=vec2f(uv.x+grad.x*0.018,0.67-(uv.y-0.80)*3.1+grad.y*0.017);
+    }
+    let shift=(hash1(seed*2.83+3.1)-0.5)*0.034;
+    p.x-=shift;
+    if(p.x<0.002 || p.x>0.998 || p.y<0.001 || p.y>0.74){return vec3f(0.0);}
+    let front=0.002+0.73*smoothstep(0.0,0.25,phase);
+    let reveal=1.0-smoothstep(front-0.021,front+0.015,p.y);
+    if(reveal<0.002){return vec3f(0.0);}
+    let localPos=clamp(p,vec2f(0.002),vec2f(0.998));
+    let crop=boltCrop(u32(index));
+    let localPx=localPos*vec2f(640.0,360.0)-crop.original.xy;
+    if(any(localPx<vec2f(0.0)) || any(localPx>=crop.original.zw)){return vec3f(0.0);}
+    let spark=sunbird_image_bolts((crop.packed+localPx)/vec2f(1814.0,1057.0)).rgb;
+    let colorSeed=hash1(seed*5.7+9.0);
+    let violet=select(0.12+0.30*colorSeed,0.82+0.18*colorSeed,colorSeed>0.29);
+    let core=mix(vec3f(0.80,0.88,1.0),vec3f(0.96,0.72,1.0),violet);
+    let inner=mix(vec3f(0.10,0.30,0.88),vec3f(0.86,0.13,1.0),violet);
+    let outer=mix(vec3f(0.05,0.13,0.48),vec3f(0.62,0.08,0.88),violet);
+    let pulse=smoothstep(0.0,0.10,phase)*(1.0-smoothstep(0.26,1.08,phase));
+    if(water){
+      return (0.055*core*spark.r+0.15*inner*spark.g+0.28*outer*spark.b)*waterMask*reveal*pulse;
+    }
+    return skyMask*reveal*pulse*(core*spark.r+0.66*inner*spark.g+0.38*outer*spark.b);
+  }
+
+  // Wind only affects the separate transparent leaf layer, never the static clean scene.
+  fn foliageMotion(uv:vec2f,t:f32)->vec2f {
+    let x=uv.x; let y=uv.y;
+    let fromTrunk=0.48+0.52*smoothstep(0.035,0.26,abs(x-0.64));
+    let lower=1.0-smoothstep(0.64,0.72,y);
+    let rooted=1.0-smoothstep(0.735,0.795,y);
+    let amp=mix(0.0019*rooted,0.0040,lower)*fromTrunk;
+    let gust=0.63*sin(t*0.81+x*15.0+y*22.0)+0.37*sin(t*1.47-x*23.0+y*19.0);
+    let flutter=sin(t*3.1+x*108.0-y*83.0);
+    let rise=sin(t*1.12+x*19.0-y*15.0);
+    return vec2f(amp*(gust+0.23*flutter),amp*(0.39*rise+0.10*flutter));
+  }
+
+  @fragment
+  fn main(@builtin(position) pos:vec4f) -> @location(0) vec4f {
+    let uv=sunbird_cover_scene(pos.xy);
+    let t=sunbird.time;
+    let first=sunbird_image_scene(uv);
+    let water=first.a*smoothstep(0.79,0.82,uv.y);
+
+    // Water normals are localPos and computed only below the traced shoreline.
+    var grad=vec2f(0.0);
+    var ring=vec4f(0.0);
+    var waterWarp=vec2f(0.0);
+    var fresnel=0.0;
+    var flatFresnel=0.0;
+    if(water>0.002){
+      let depth=max(uv.y-0.60,0.08);
+      let p=vec2f((uv.x-0.5)*(1672.0/941.0),1.0)/depth;
+      ring=impactRing(p,t);
+      ring=vec4f(ring.xy,ring.z,impactSplash(uv,p,t));
+      grad=swellGradient(p,t)+ring.xy;
+      let normal=normalize(vec3f(-grad.x,1.0,-grad.y));
+      let view=normalize(vec3f(-p.x,1.0,-p.y));
+      fresnel=schlick(dot(normal,view));
+      flatFresnel=schlick(view.y);
+      let near=0.30+0.70*smoothstep(0.80,1.0,uv.y);
+      waterWarp=water*near*clamp(vec2f(grad.x*0.006,-grad.y*0.015),vec2f(-0.0011,-0.0017),vec2f(0.0011,0.0017));
+    }
+    let pane=glassBeads(uv,t);
+    let bead=pane.lens;
+    let edge=smoothstep(0.0,0.035,min(uv.x,1.0-uv.x));
+    let q=clamp(uv+edge*waterWarp+clamp(bead.xy,vec2f(-0.007,-0.0045),vec2f(0.007,0.0045)),vec2f(0.0),vec2f(1.0));
+
+    // Base stays fixed except localized water reflection and optical refraction.
+    let moved=sunbird_image_scene(q);
+    var color=moved.rgb;
+    var leaves=vec4f(0.0);
+    let foliageRegion=(q.y>0.025 && q.y<0.16 && q.x>0.46 && q.x<0.82)
+      ||(q.y>=0.16 && q.y<0.33 && q.x>0.32 && q.x<0.87)
+      ||(q.y>=0.33 && q.y<0.51 && q.x>0.15 && q.x<0.96)
+      ||(q.y>=0.51 && q.y<0.68 && q.x>0.09 && q.x<0.85)
+      ||(q.y>=0.68 && q.y<0.825 && q.x>0.26);
+    if(foliageRegion){
+      let foliageUV=clamp(q+foliageMotion(q,t),vec2f(0.0),vec2f(1.0));
+      let foliagePx=foliageUV*vec2f(1672.0,941.0);
+      if(foliagePx.x>=169.0 && foliagePx.y>=36.0 && foliagePx.y<=751.0){
+        leaves=sunbird_image_foliage((foliagePx-vec2f(169.0,36.0))/vec2f(1503.0,715.0));
+      }
+      color=mix(color,leaves.rgb,leaves.a);
+    }
+    let staticTree=moved.a*(1.0-smoothstep(0.76,0.799,uv.y));
+    let tree=1.0-(1.0-staticTree)*(1.0-leaves.a);
+    let actualSky=(1.0-tree)*(1.0-smoothstep(0.61,0.71,uv.y));
+
+    if(water>0.002){
+      // Neutral crest/trough and Fresnel variation; no colored fire-like shimmer.
+      let shade=0.046*(fresnel-flatFresnel);
+      color=color*(1.0+shade*water);
+    }
+    color+=stormLight(uv,t,actualSky,water,grad);
+
+    // Three moving depth layers: behind tree, drifting across trunk, and low foreground wisps.
+    if(uv.y>0.43 && uv.y<0.95){
+    let x=uv.x; let y=uv.y;
+    let farWave=0.55+0.26*sin(x*11.0+y*4.0-t*0.26)+0.19*sin(x*23.0-y*7.0-t*0.39);
+    let farY=0.632+0.028*sin(x*6.0-t*0.12);
+    let farFog=(0.12+0.27*smoothstep(0.25,0.79,farWave))*(1.0-smoothstep(0.028,0.17,abs(y-farY)))*(1.0-tree);
+    color=mix(color,vec3f(0.34,0.35,0.37),farFog);
+    let rootRegion=1.0-smoothstep(0.20,0.52,abs(x-0.64));
+    let rolling=0.51+0.29*sin(x*14.0+y*9.0-t*0.45)+0.20*sin(x*35.0-y*13.0-t*0.67);
+    let frontY=0.742+0.035*sin(x*8.0-t*0.26)+0.013*sin(x*19.0-t*0.36);
+    let bank=(0.13+0.43*smoothstep(0.28,0.80,rolling))*(1.0-smoothstep(0.025,0.157,abs(y-frontY)))*(0.47+0.53*rootRegion)*(1.0-0.50*water)*smoothstep(0.50,0.62,y);
+    color=mix(color,vec3f(0.41,0.42,0.43),bank);
+    let wispWave=0.5+0.5*sin(x*25.0+y*12.0-t*0.85);
+    let wispY=0.826+0.018*sin(x*11.0-t*0.38);
+    let veil=(0.07+0.21*smoothstep(0.35,0.76,wispWave))*(1.0-smoothstep(0.010,0.077,abs(y-wispY)))*(0.40+0.60*rootRegion)*(1.0-0.52*water);
+    color=mix(color,vec3f(0.40,0.41,0.43),veil);
+    }
+    // Brief water-local silver/dark surface crests remain visible through the low fog.
+    if(water>0.002){
+      color=color*(1.0+0.125*water*ring.z)+vec3f(0.035,0.036,0.038)*water*ring.z;
+      color+=water*vec3f(0.52,0.61,0.72)*ring.w*0.080;
+    }
+
+    // Rain heads and their tails occupy distinct depths. Far rain is occluded by the tree.
+    var far=vec3f(0.0);
+    if(actualSky>0.001){far=rainLayer(uv,t,94.0,20.0,0.32,0.10,0.965,0.72)*actualSky;}
+    let near=rainLayer(uv,t+0.37,36.0,8.0,0.43,0.15,0.935,1.10);
+    color=mix(color,color*0.78+vec3f(0.015,0.021,0.027),near.x*0.40);
+    color+=vec3f(0.55,0.65,0.71)*(near.y*0.095+near.z*0.040+far.y*0.042+far.z*0.020);
+    color=mix(color,vec3f(0.41,0.415,0.42),pane.condensation);
+    color=color*(1.0+bead.w)+vec3f(bead.z);
+
+    // Clear neutral glossy reflection across upper glass, with an unobtrusive edge sheen.
+    let sheen=0.10*(1.0-smoothstep(0.0,0.27,uv.y))*(0.60+0.40*(1.0-uv.x));
+    let rim=0.024*(1.0-smoothstep(0.0,0.08,min(uv.x,1.0-uv.x)));
+    color=mix(color,vec3f(0.66,0.68,0.70),sheen+rim);
+    let vignette=1.0-0.12*smoothstep(0.26,0.86,length((uv-vec2f(0.56,0.58))*vec2f(1.0,0.80)));
+    color=clamp(color*vignette,vec3f(0.0),vec3f(1.0));
+    return vec4f(color,0.93);
+  }
+}
